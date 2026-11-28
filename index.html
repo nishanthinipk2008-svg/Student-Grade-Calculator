@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Grade Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+
+    <main class="container">
+
+        <header>
+            <div class="logo">SGC</div>
+            <h1>Student Grade <span>Calculator</span></h1>
+            <p>Calculate your performance. Celebrate your progress.</p>
+        </header>
+
+        <section class="calculator">
+
+            <div class="section-heading">
+                <h2>Student Details</h2>
+                <span class="step">01 / INPUT</span>
+            </div>
+
+            <form id="gradeForm">
+
+                <div class="input-group">
+                    <label>Student Name</label>
+                    <input type="text" id="studentName"
+                        placeholder="Enter your name" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Register Number</label>
+                    <input type="text" id="registerNumber"
+                        placeholder="Enter register number" required>
+                </div>
+
+                <div class="section-heading marks-heading">
+                    <h2>Subject Marks</h2>
+                    <span class="step">5 SUBJECTS</span>
+                </div>
+
+                <div class="marks-grid">
+                    <div class="input-group">
+                        <label>Subject 1</label>
+                        <input type="number" class="mark"
+                            placeholder="0 - 100" min="0" max="100" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Subject 2</label>
+                        <input type="number" class="mark"
+                            placeholder="0 - 100" min="0" max="100" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Subject 3</label>
+                        <input type="number" class="mark"
+                            placeholder="0 - 100" min="0" max="100" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Subject 4</label>
+                        <input type="number" class="mark"
+                            placeholder="0 - 100" min="0" max="100" required>
+                    </div>
+
+                    <div class="input-group full-width">
+                        <label>Subject 5</label>
+                        <input type="number" class="mark"
+                            placeholder="0 - 100" min="0" max="100" required>
+                    </div>
+                </div>
+
+                <button type="submit" class="calculate-btn">
+                    Calculate My Result <span>→</span>
+                </button>
+
+            </form>
+        </section>
+
+        <section class="result-card" id="resultCard">
+
+            <div class="result-top">
+                <div>
+                    <span class="result-label">ACADEMIC REPORT</span>
+                    <h2 id="resultName">Student Name</h2>
+                    <p id="resultReg">Register Number</p>
+                </div>
+                <div class="result-icon">✦</div>
+            </div>
+
+            <div class="grade-display">
+                <div>
+                    <span class="result-label">YOUR GRADE</span>
+                    <div class="grade" id="grade">A+</div>
+                </div>
+
+                <div class="status" id="status">PASS</div>
+            </div>
+
+            <div class="progress-area">
+                <div class="progress-info">
+                    <span>Overall Performance</span>
+                    <strong id="percentage">0%</strong>
+                </div>
+                <div class="progress-track">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-box">
+                    <span>Total Marks</span>
+                    <h3 id="total">0/500</h3>
+                </div>
+
+                <div class="stat-box">
+                    <span>Average</span>
+                    <h3 id="average">0</h3>
+                </div>
+            </div>
+
+            <div class="result-footer">
+                <span>✦ Keep Learning. Keep Growing.</span>
+                <span>SGC 2026</span>
+            </div>
+
+        </section>
+
+        <button class="reset-btn" id="resetBtn" type="button">
+            ↻ Reset Calculator
+        </button>
+
+        <footer>Designed with passion • Student Grade Calculator</footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
